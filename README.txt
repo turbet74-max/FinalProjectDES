@@ -7,7 +7,15 @@ Then, set cellOfStructures = {gulfDataset}. Then, run runningExperiment2.m to ge
 Run maskVectors_12_9_2026.m and then maskPlots_12_9_2026.m to plot the domain of grid squares that were KEPT.
 
 
+
+
+----Note, at this point, I dropped the 0.1-degree data because of lack of coverage.
+
+
 Then, run connected_components_12_9_2026.m to generate the table of connected components, as well as a structure, called variants_v2, which holds the transfer matrices as well as other data. Run variants_addBins.m to add connected component analysis data to the same structure variants_v2.
+
+
+----Note, at this point, I dropped the 12-hr data because of more components than the rest.
 
 Run plottingConnectedComponents.m next to visualize the connected components.
 
