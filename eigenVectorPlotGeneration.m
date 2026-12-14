@@ -1,0 +1,10 @@
+% Run one at a time
+%plotRightLeftEigenvectorGeo(1, variants_v2, 0.5, 10, 0)
+%plotRightLeftEigenvectorGeo(2, variants_v2, 0.5, 11, 0)
+%plotRightLeftEigenvectorGeo(3, variants_v2, 0.5, 11, 0)
+%plotRightLeftEigenvectorGeo(4, variants_v2, 0.25, 10, 0)
+%plotRightLeftEigenvectorGeo(5, variants_v2, 0.25, 11, 0)
+% plotRightLeftEigenvectorGeo(6, variants_v2, 0.25, 11, 0)
+% plotRightLeftEigenvectorGeo(7, variants_v2, 1, 10, 0)
+%plotRightLeftEigenvectorGeo(8, variants_v2, 1, 11, 0)
+% plotRightLeftEigenvectorGeo(9, variants_v2, 1, 11, 0)
